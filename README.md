@@ -66,5 +66,6 @@ pytest -v
   "availability": "In stock (22 available)",
   "description": "It's hard to imagine a world without..."
 }
+
 Автор: Irina Dvoryashina
 МФТИ, 2025
