@@ -26,8 +26,7 @@ python scraper.py
 python -c "import scraper; scraper.scrape_books(is_save=True)"
 
 ## Структура проекта
-nginx
-Копировать код
+
 HW3 Dvoryashina/
 ├── artifacts/              # Результаты парсинга (books_data.txt)
 ├── notebooks/              # Jupyter ноутбук с выполненными ячейками
