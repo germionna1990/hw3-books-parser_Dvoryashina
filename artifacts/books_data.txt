@@ -1,0 +1,2 @@
+{'title': 'Book 1', 'price': '£20.00', 'rating': 'Two', 'availability': 'In stock (8 available)', 'description': 'First book description.'}
+{'title': 'Book 2', 'price': '£30.00', 'rating': 'Four', 'availability': 'In stock (3 available)', 'description': 'Second book description.'}
